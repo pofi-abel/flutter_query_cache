@@ -6,7 +6,7 @@ Works with any HTTP client (Dio, http, Chopper, GraphQL, etc.). No codegen is re
 
 -----
 
-## Table of Contents
+## Table of Contents 
 
   * [Features](https://www.google.com/search?q=%23features)
   * [Installation](https://www.google.com/search?q=%23installation)
