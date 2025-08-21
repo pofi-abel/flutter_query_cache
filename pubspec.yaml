@@ -1,0 +1,30 @@
+name: flutter_query_cache
+description: A lightweight server-state manager (inspired by React Query) built for Riverpod in Flutter.
+version: 0.1.0
+homepage: https://github.com/your-username/flutter_query_cache
+repository: https://github.com/your-username/flutter_query_cache
+issue_tracker: https://github.com/your-username/flutter_query_cache/issues
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+topics:
+  - cache
+  - riverpod
+  - query
+  - state-management
+  - flutter
+
+flutter:
+  uses-material-design: true
