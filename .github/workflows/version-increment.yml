@@ -83,6 +83,8 @@ jobs:
     - name: Commit and push changes
       run: |
         NEW_VERSION="${{ steps.new_version.outputs.new }}"
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
         git add pubspec.yaml CHANGELOG.md
         git commit -m "chore: bump version to $NEW_VERSION [skip-version-increment]"
-        git push origin main
+        git remote set-url origin
