@@ -6,7 +6,7 @@ void main() {
   runApp(
     const ProviderScope(
       child: QueryCacheAppScope(
-        child: MyApp(),
+        child: MyApp(), 
       ),
     ),
   );
